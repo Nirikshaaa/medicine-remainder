@@ -1,0 +1,69 @@
+:root {
+  /* Palette: Soft Sage Green, Warm Cream, Muted Lavender */
+  --cream-50: #fdfbf7;
+  --cream-100: #f8f4eb;
+  --cream-200: #efe8d8;
+  --cream-300: #e2d7c1;
+
+  --sage-50: #f1f6f2;
+  --sage-100: #e1ece3;
+  --sage-200: #c5dac9;
+  --sage-300: #9ec0a6;
+  --sage-500: #557f62;
+  --sage-600: #3d644a;
+  --sage-700: #2b4a36;
+  --sage-900: #1b3123;
+
+  --lavender-50: #f5f3fa;
+  --lavender-100: #e9e4f4;
+  --lavender-200: #d5cce9;
+  --lavender-500: #6c5b93;
+  --lavender-700: #4c3e6e;
+
+  /* Neutrals & Semantic */
+  --surface-card: #ffffff;
+  --surface-subtle: #faf7f1;
+  --text-primary: #1f2d24;
+  --text-secondary: #4a5a50;
+  --text-muted: #66756b;
+  --border-soft: #dfd9cc;
+  --border-sage: #c8dacb;
+
+  /* Feedback states - calm, high contrast, non-alarming */
+  --success-bg: #e7f3ea;
+  --success-border: #8eb899;
+  --success-text: #1f4d2e;
+
+  --warning-bg: #fbf4e4;
+  --warning-border: #d9be82;
+  --warning-text: #634912;
+
+  --error-bg: #faeceb;
+  --error-border: #d49894;
+  --error-text: #7a2723;
+
+  --info-bg: #f1eef9;
+  --info-border: #bfb3dc;
+  --info-text: #453668;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 3px rgba(31, 45, 36, 0.05);
+  --shadow-sm: 0 4px 14px rgba(31, 45, 36, 0.06);
+  --shadow-md: 0 10px 30px rgba(31, 45, 36, 0.08);
+  --shadow-focus: 0 0 0 3px rgba(85, 127, 98, 0.28);
+
+  /* Transitions */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 240ms;
+}
